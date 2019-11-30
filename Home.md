@@ -2,7 +2,7 @@ Welcome to the fabric-o-matic wiki!
 
 Here I'm gonna put some constructions for node FX.
 
-[[Selvedge]] - material transition at edges
+[[Edge]] - material transition at edges
 
 [[Wobbling]] - shifting stripes keeping width
 
